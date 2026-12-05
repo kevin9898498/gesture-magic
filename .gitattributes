@@ -1,0 +1,2 @@
+# Windows 批次檔要保持 CRLF，下載後才能直接雙擊執行
+*.cmd text eol=crlf
